@@ -40,7 +40,7 @@ function HomepageHeader() {
               />
               <div className={styles.statusBadge}>
                 <span className={styles.statusDot}></span>
-                Available for research colloborations
+                Available for research collaborations
               </div>
             </div>
             

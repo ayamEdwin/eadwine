@@ -76,7 +76,7 @@ Legged locomotion, safety, and interaction between humans and robots are the int
 - **Safety-critical embedded control:** In my thesis, designed PID current-feedback control for motor torque regulation with limit-switch safety interlocks, fault detection, and emergency stops, plus a human-machine interface for intuitive operator control.
 - **Real-time firmware and robotics hardware:** Led firmware architecture for time-triggered and event-triggered control tasks, and assisted with calibration and testing of DC motors and ROV equipment during an internship in robotics.
 - **Simulation (early stage):** Building a GPU-first physics simulator purpose-built for humanoid robots, as a foundation for testing safe locomotion and contact behavior.
-- **Perception (early stage):** Developing a from-scratch method that reconstructs 3D object shape from camera video, with the goal of producing geometry usable in physics simulation. The 2D and 3D fitting prototypes are working and I am extending them to colour.
+- **Perception (early stage):** Developing a method that reconstructs 3D object shape from camera video, with the goal of producing geometry usable in physics simulation.
 
 ## References
 

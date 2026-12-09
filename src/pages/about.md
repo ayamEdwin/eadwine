@@ -283,7 +283,7 @@ I believe in a future where autonomous and intelligent robots will one day take 
 <li><Bot size={18} /><code>Human-Robot Interaction</code> : Creating intuitive, natural and safe interactions between humans and robots</li>
 
 ## Applications
-<li><Bot size={18} /><code>Assistive Robotics</code> : Developing robots to assist the physically challenged, elderly, and children in homes and hospitals and to colloborate safely with human counterparts at work.</li>
+<li><Bot size={18} /><code>Assistive Robotics</code> : Developing robots to assist the physically challenged, elderly, and children in homes and hospitals and to collaborate safely with human counterparts at work.</li>
 
 </ul>
 
@@ -336,6 +336,6 @@ I believe in a future where autonomous and intelligent robots will one day take 
 
 :::note
 
-I'm avalable for research colloborations. Let's connect and break the boundaries of Moravec's paradox together.
+I'm avalable for research collaborations. Let's connect and break the boundaries of Moravec's paradox together.
 
 :::
