@@ -3,7 +3,7 @@ import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
 const baseUrl = '/eadwine';
-const latestProjectLink = `${baseUrl}/docs/personal-projects/06-rova`;
+const latestProjectLink = `${baseUrl}/docs/personal-projects/rova`;
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
@@ -81,7 +81,7 @@ const config: Config = {
     announcementBar: {
       id: 'release-rova-2026-12', // Increment this to show the banner again after users close it
       content:
-        `<a href="${latestProjectLink}">🎉 <strong>I'm excited to share this new milestone!</strong> Explore Rova 🥳</a>`,
+        `🎉 <strong>I'm excited to share this new milestone!</strong> — <a href="${latestProjectLink}">Check it out 🥳</a>`,
       backgroundColor: '#18181b', // matches your dark background
       textColor: '#f5f5f7',       // matches your --ifm-color-content
       isCloseable: true,
